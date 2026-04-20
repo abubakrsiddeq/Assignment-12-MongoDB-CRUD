@@ -12,7 +12,7 @@
 
 ## Base URL
 
-http://localhost:5000
+http://localhost:5503
 
 ## Product API Endpoints
 
